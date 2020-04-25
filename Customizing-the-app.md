@@ -1,6 +1,6 @@
-## Customizing the app
+The app is easily customizable. If you want to provide a version to your friends without them needing to change the configuration by themselves, you can absolutely do so. 
 
-The app is easily customizable. If you want to provide a version to your friends without them needing to change the configuration by themselves, you can absolutely do so.
+You can also learn about how to change the standard configuration for radiostreams, adding different color schemes and more!
 
 ### How to start
 
