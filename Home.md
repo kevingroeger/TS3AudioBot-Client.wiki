@@ -1,0 +1,3 @@
+Welcome to the TS3AudioBot-Client wiki!
+
+Here you can learn about how the TS3AudioBot-Client is built and how to customize the client to your needs!
